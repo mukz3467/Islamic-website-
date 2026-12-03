@@ -1,0 +1,6 @@
+{
+  "name": "Noor-e-Hidayat",
+  "description": "Noor-e-Hidayat — A serene, all-in-one Islamic companion for Android featuring the Holy Quran with translation and tafseer, prayer times, Qibla finder, mosque locator, daily duas, Islamic academies, Seerah, and Hajj & Umrah guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
